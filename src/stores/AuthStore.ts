@@ -28,7 +28,7 @@ interface ApiError {
 }
 
 // สร้าง axios instance สำหรับใน store
-const api = axios.create({ baseURL: 'http://localhost:3001/api' });
+const api = axios.create({ baseURL: (import.meta.env.VITE_API_BASE_URL || 'http://localhost:3001') + '/api' });
 
 // เพิ่ม interceptor สำหรับ auto-refresh token
 api.interceptors.response.use(
