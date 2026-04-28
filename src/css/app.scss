@@ -1,0 +1,389 @@
+// app global css in SCSS form
+
+// Import Inter font for professional typography
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+// Global typography with Inter font and forced dark mode fallback
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #0f172a !important; /* Force dark background */
+  color: #f8fafc !important; /* Force light text */
+}
+
+// Perfect number alignment for financial data
+.q-table tbody td {
+  font-variant-numeric: tabular-nums;
+}
+
+// Fix Q-Select dropdown colors in dark mode
+.body--dark .q-menu {
+  background-color: #1e293b !important;
+  border: 1px solid #334155;
+}
+
+.body--dark .q-item {
+  color: #f8fafc !important;
+}
+
+.body--dark .q-item:hover {
+  background-color: #334155 !important;
+}
+
+// Standardize Q-Select styling across all pages
+.q-select {
+  .q-field__control {
+    border-radius: 8px !important;
+  }
+  
+  .q-field__native {
+    font-weight: 500 !important;
+  }
+  
+  .q-field__label {
+    font-weight: 600 !important;
+  }
+}
+
+// Professional Dark Mode Theme - HIGH CONTRAST
+.body--dark {
+  // Base colors for high contrast
+  --text-primary: #ffffff !important;
+  --text-secondary: #e2e8f0 !important;
+  --text-muted: #94a3b8 !important;
+  --bg-primary: #0f172a !important;
+  --bg-secondary: #1e293b !important;
+  --bg-tertiary: #334155 !important;
+  --border-color: #475569 !important;
+  
+  // Force white text on all elements
+  * {
+    color: var(--text-primary) !important;
+  }
+  
+  // Override specific Quasar components for maximum contrast
+  .q-card {
+    background-color: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border-color) !important;
+  }
+  
+  .q-field {
+    .q-field__label {
+      color: var(--text-secondary) !important;
+      font-weight: 500 !important;
+    }
+    
+    .q-field__native {
+      color: var(--text-primary) !important;
+      background-color: var(--bg-tertiary) !important;
+    }
+    
+    .q-field__control {
+      color: var(--text-primary) !important;
+      background-color: var(--bg-tertiary) !important;
+      border-color: var(--border-color) !important;
+    }
+    
+    .q-field__marginal {
+      color: var(--text-secondary) !important;
+    }
+  }
+  
+  .q-input {
+    .q-field__native {
+      color: var(--text-primary) !important;
+      background-color: var(--bg-tertiary) !important;
+    }
+  }
+  
+  .q-textarea {
+    .q-field__native {
+      color: var(--text-primary) !important;
+      background-color: var(--bg-tertiary) !important;
+    }
+  }
+  
+  .q-btn {
+    color: var(--text-primary) !important;
+    
+    &.q-btn--outline {
+      border-color: var(--text-secondary) !important;
+    }
+    
+    &.q-btn--flat {
+      &:hover {
+        background-color: rgba(255, 255, 255, 0.1) !important;
+      }
+    }
+  }
+  
+  .q-select {
+    .q-select__dropdown {
+      background-color: var(--bg-secondary) !important;
+      color: var(--text-primary) !important;
+      border: 1px solid var(--border-color) !important;
+    }
+    
+    .q-item {
+      color: var(--text-primary) !important;
+      
+      &:hover {
+        background-color: var(--bg-tertiary) !important;
+      }
+    }
+  }
+  
+  .q-table {
+    background-color: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+    
+    .q-table__title {
+      color: var(--text-primary) !important;
+      font-weight: 600 !important;
+    }
+    
+    th {
+      color: var(--text-primary) !important;
+      background-color: var(--bg-tertiary) !important;
+      font-weight: 600 !important;
+    }
+    
+    td {
+      color: var(--text-secondary) !important;
+      border-color: var(--border-color) !important;
+    }
+  }
+  
+  .q-dialog {
+    .q-card {
+      background-color: var(--bg-secondary) !important;
+      color: var(--text-primary) !important;
+      border: 1px solid var(--border-color) !important;
+      
+      .q-card__title {
+        color: var(--text-primary) !important;
+        font-weight: 600 !important;
+      }
+      
+      .q-card__subtitle {
+        color: var(--text-secondary) !important;
+      }
+    }
+  }
+  
+  .q-drawer {
+    background-color: var(--bg-secondary) !important;
+    border-right: 1px solid var(--border-color) !important;
+    
+    .q-item {
+      color: var(--text-primary) !important;
+      
+      &:hover {
+        background-color: var(--bg-tertiary) !important;
+      }
+    }
+    
+    .q-item__label {
+      color: var(--text-primary) !important;
+    }
+    
+    .q-item__section--avatar {
+      color: var(--text-primary) !important;
+    }
+  }
+  
+  .q-header {
+    background-color: var(--bg-secondary) !important;
+    border-bottom: 1px solid var(--border-color) !important;
+  }
+  
+  .q-toolbar {
+    color: var(--text-primary) !important;
+  }
+  
+  .q-page {
+    background-color: var(--bg-primary) !important;
+    color: var(--text-primary) !important;
+  }
+  
+  .q-page-container {
+    background-color: var(--bg-primary) !important;
+  }
+  
+  // Status colors with proper contrast
+  .text-positive {
+    color: #4ade80 !important;
+    font-weight: 500 !important;
+  }
+  
+  .text-negative {
+    color: #f87171 !important;
+    font-weight: 500 !important;
+  }
+  
+  .text-warning {
+    color: #fbbf24 !important;
+    font-weight: 500 !important;
+  }
+  
+  .text-info {
+    color: #60a5fa !important;
+    font-weight: 500 !important;
+  }
+  
+  // Component specific fixes
+  .portfolio-page {
+    background-color: var(--bg-primary) !important;
+    color: var(--text-primary) !important;
+    
+    .page-title {
+      color: var(--text-primary) !important;
+    }
+    
+    .page-subtitle {
+      color: var(--text-secondary) !important;
+    }
+    
+    .portfolio-card {
+      background-color: var(--bg-secondary) !important;
+      color: var(--text-primary) !important;
+      border: 1px solid var(--border-color) !important;
+      
+      .portfolio-name {
+        color: var(--text-primary) !important;
+      }
+      
+      .created-date {
+        color: var(--text-muted) !important;
+      }
+      
+      .label {
+        color: var(--text-secondary) !important;
+      }
+      
+      .value {
+        color: var(--text-primary) !important;
+      }
+    }
+    
+    .empty-title {
+      color: var(--text-primary) !important;
+    }
+    
+    .empty-description {
+      color: var(--text-secondary) !important;
+    }
+  }
+}
+
+// Professional Light Mode Theme
+.body--light {
+  --text-primary: #1e293b !important;
+  --text-secondary: #64748b !important;
+  --text-muted: #94a3b8 !important;
+  --bg-primary: #f8fafc !important;
+  --bg-secondary: #ffffff !important;
+  --bg-tertiary: #f1f5f9 !important;
+  --border-color: #e2e8f0 !important;
+  
+  .q-card {
+    background-color: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border-color) !important;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1) !important;
+  }
+  
+  .q-field {
+    .q-field__label {
+      color: var(--text-secondary) !important;
+      font-weight: 500 !important;
+    }
+    
+    .q-field__native {
+      color: var(--text-primary) !important;
+      background-color: var(--bg-secondary) !important;
+    }
+  }
+  
+  .portfolio-page {
+    background-color: var(--bg-primary) !important;
+    color: var(--text-primary) !important;
+    
+    .portfolio-card {
+      background-color: var(--bg-secondary) !important;
+      color: var(--text-primary) !important;
+      border: 1px solid var(--border-color) !important;
+    }
+  }
+}
+
+// General improvements for both themes
+.page-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  line-height: 1.2;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+
+.card {
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+}
+
+// Text overflow prevention
+.text-ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.text-break {
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+// Professional spacing
+.spacing-sm { margin: 0.5rem; }
+.spacing-md { margin: 1rem; }
+.spacing-lg { margin: 1.5rem; }
+.spacing-xl { margin: 2rem; }
+
+// Global Dark Mode Scrollbar Styling
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+// Firefox scrollbar styling
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #334155 #0f172a;
+}
